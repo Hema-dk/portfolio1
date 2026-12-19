@@ -1,0 +1,128 @@
+body{
+    background-color: bisque;
+}
+
+.main{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    height:100vh;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+    
+}
+
+img{
+    border-radius: 200px;
+}
+
+
+
+.submain{
+    max-width: 400px;
+    padding: 20px;
+}
+
+.sub{
+    font-size: 20px;
+}
+
+.el{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin: 10px;
+}
+
+.top{
+    display:inline-flex;
+    justify-content: right;
+   gap: 20px;
+    float: right;       
+    margin-right: 100px;
+}
+
+.button{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display:inline-block;
+    background-color: black;
+    color: white;
+    margin-top:10px;
+    padding: 10px;
+    border-radius: 7px;
+    transition-duration: 0.25s;
+}
+
+.button:hover{
+    background-color: white;
+    color: black;
+
+}
+/* Projects Section Wrapper */
+.projects-section {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 20px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.projects-section h2 {
+  margin-bottom: 20px;
+  border-bottom: 2px solid #776a6a;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Places the 3 boxes side-by-side */
+.projects-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap; /* Stacks cleanly on small screens */
+}
+
+/* Individual Project Box */
+.project-card {
+  flex: 1;
+  min-width: 260px;
+  background-color: #ffffff;
+  border: 2px solid #776a6a;
+  border-radius: 8px;
+  padding: 15px;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+}
+
+/* Uniform image sizing inside each box */
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.project-card h3 {
+  margin: 12px 0 6px 0;
+  font-size: 1.1rem;
+}
+
+.project-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555555;
+  transition: color 0.3s ease;
+}
+
+/* Color change on hover using :hover pseudo-class */
+.project-card:hover {
+  background-color: #776a6a; /* Matches your divider line color */
+  color: #ffffff;
+  transform: translateY(-4px); /* Subtle lift effect */
+}
+
+.project-card:hover p {
+  color: #f0f0f0;
+}
